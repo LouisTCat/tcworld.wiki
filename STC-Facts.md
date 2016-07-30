@@ -1,4 +1,4 @@
-#At a Glance: STC Facts
+##At a Glance: STC Facts
 
 Society for Technical Communication's (STC's) countdown of the top ten reasons why STC membership is important to professionals like you. 
 
